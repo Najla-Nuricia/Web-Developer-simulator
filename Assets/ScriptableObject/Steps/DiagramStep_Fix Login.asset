@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8ea8832954f76784c92016783616ad6c, type: 3}
+  m_Name: DiagramStep_Fix Login
+  m_EditorClassIdentifier: Assembly-CSharp::DiagramStepData
+  stepId: step_diagram_01
+  stepName: Fix can not login
+  stepDescription: your customer can not login on the page, fix the logic-!
+  stepIcon: {fileID: 0}
+  timeLimit: 60
+  maxAttempts: 1
+  scoreReward: 100
+  customerProblemDescription: i can not login into this web , even tho my password
+    and username are both corret. I dont know whats wrong
+  customerName: ana
+  customerAvatar: {fileID: 0}
+  diagramPieces:
+  - pieceId: 0
+    pieceSprite: {fileID: 0}
+    correctSlotIndex: 0
+    pieceName: validate
+    pieceDescription: validate username and password
+    pieceSize: {x: 0, y: 0}
+  totalSlotCount: 1
+  requireExactPosition: 1
+  allowWrongDrop: 1
